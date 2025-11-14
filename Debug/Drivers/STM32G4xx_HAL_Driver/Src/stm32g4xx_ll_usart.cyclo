@@ -1,0 +1,6 @@
+../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_usart.h:1875:22:LL_USART_SetBaudRate	4
+../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_ll_usart.c:128:13:LL_USART_DeInit	6
+../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_ll_usart.c:201:13:LL_USART_Init	9
+../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_ll_usart.c:317:6:LL_USART_StructInit	1
+../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_ll_usart.c:344:13:LL_USART_ClockInit	2
+../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_ll_usart.c:391:6:LL_USART_ClockStructInit	1

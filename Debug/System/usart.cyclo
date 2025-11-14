@@ -1,0 +1,7 @@
+../System/usart.c:33:6:MX_UART4_Init	5
+../System/usart.c:76:6:MX_UART5_Init	5
+../System/usart.c:120:6:MX_USART1_UART_Init	6
+../System/usart.c:236:6:MX_USART2_UART_Init	5
+../System/usart.c:280:6:MX_USART3_UART_Init	5
+../System/usart.c:323:6:HAL_UART_MspInit	9
+../System/usart.c:474:6:HAL_UART_MspDeInit	5

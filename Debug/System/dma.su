@@ -1,0 +1,2 @@
+../Drivers/CMSIS/Include/core_cm4.h:1856:26:NVIC_EncodePriority	4	static
+../System/dma.c:42:6:MX_DMA_Init	24	static,ignoring_inline_asm

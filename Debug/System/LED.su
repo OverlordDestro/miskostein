@@ -1,0 +1,11 @@
+../System/LED.c:182:6:LED_on	0	static
+../System/LED.c:211:6:LED_off	0	static
+../System/LED.c:223:6:LED_toggle	0	static
+../System/LED.c:234:6:LED_set	0	static
+../System/LED.c:269:6:LEDs_on	4	static
+../System/LED.c:300:6:LEDs_off	4	static
+../System/LED.c:340:6:LEDs_write	4	static
+../System/LED.c:113:6:LED_init	8	static
+../System/LED.c:382:9:LED_is_on	0	static
+../System/LED.c:391:9:LEDs_read	4	static
+../System/LED.c:420:6:LED_demo	8	static

@@ -1,0 +1,6 @@
+../Drivers/external/lcd.c:23:13:LCD_IO_Init	1
+../Drivers/external/lcd.c:60:6:LCD_SetBacklight	2
+../Drivers/external/lcd.c:81:6:LCD_FillRect	2
+../Drivers/external/lcd.c:108:6:LCD_SendData	1
+../Drivers/external/lcd.c:120:6:LCD_ClearScreen	1
+../Drivers/external/lcd.c:38:6:LCD_Init	1

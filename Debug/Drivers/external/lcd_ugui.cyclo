@@ -1,0 +1,3 @@
+../Drivers/external/lcd_ugui.c:11:6:UserPixelSetFunction	1
+../Drivers/external/lcd_ugui.c:17:11:_HW_FillFrame_	1
+../Drivers/external/lcd_ugui.c:26:8:LCD_UG_init	1

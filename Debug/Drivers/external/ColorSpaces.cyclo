@@ -1,0 +1,2 @@
+../Drivers/external/ColorSpaces.c:5:6:HSVtoRGB	6
+../Drivers/external/ColorSpaces.c:35:10:RGB888_to_RGB565	1

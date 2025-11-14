@@ -1,0 +1,2 @@
+../System/SinLUT.c:39:6:lut_init	2
+../System/SinLUT.c:47:7:lut_sinf	2

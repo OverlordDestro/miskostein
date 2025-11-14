@@ -1,0 +1,2 @@
+../System/joystick.c:9:6:joystick_init	0	static
+../System/joystick.c:26:6:joystick_get	4	static
